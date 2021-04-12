@@ -51,6 +51,11 @@
 ### 名称由来
 ### 聚焦
 ### 使命/愿景
+> 我们是比特荒野上的殖民者，也是指路人； 我们是赛博朋克原住民的血族，也是他们的导师； 我们回溯往矣，拥抱当下，探索未来； 我们是奇忽局。
+
+We are the colonists and the pathfinders in the Byte Wilderness. We are the bloodline and mentors of the Cyberpunk Natives. We are looking after the past, embracing the present, and exploring the future. We are the Singularity Fantasy Bureau.
+
+—— @Tz
 ### 价值观
 ## 内容✏️
 ### 出现了什么问题？
